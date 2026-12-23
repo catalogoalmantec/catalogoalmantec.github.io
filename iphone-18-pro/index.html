@@ -34,6 +34,6 @@ a{display:inline-block;background:#1748d8;color:#fff;font-weight:600;text-decora
 <h1>iPhone 18 Pro, desde 1450 €</h1>
 <p>Nuevo y precintado, con funda, protector y auriculares de regalo. Pídelo por WhatsApp a Almantec: 644 11 92 50.</p>
 <a href="../#iphone-18-pro">Ver el iPhone 18 Pro</a>
-<script>location.replace('../#iphone-18-pro')</script>
+<script>var r=document.referrer;location.replace('../'+(r&&r.indexOf(location.origin)?'?de='+encodeURIComponent(r):'')+'#iphone-18-pro')</script>
 </body>
 </html>
